@@ -1,5 +1,7 @@
 # protools
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Personal protein processing tool collections. Python library covering
 sequence / structure I/O, annotation, fix/convert, clustering,
 AlphaFold & PDB databases, and ML dataset splits.
