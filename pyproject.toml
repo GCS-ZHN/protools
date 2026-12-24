@@ -14,11 +14,11 @@ description = "A simple python package for protein process"
 readme = "README.md"
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Topic :: Scientific/Engineering :: Bio-Informatics",
 ]
-license = {text = "MIT"}
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = [
     "biopython>=1.82",

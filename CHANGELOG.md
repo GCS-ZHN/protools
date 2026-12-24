@@ -19,6 +19,7 @@ Unreleased changes (will move under the next `v*` tag when cut).
   architecture doc instead of restating it.
 
 ### Changed
+- Relicensed the project from MIT to MITNC-1.0 (source-available).
 - `README.md` — slimmed to install + module index; defers layout
   details to `docs/architecture/overview.md`.
 - `README.md` — added skills installation instructions
